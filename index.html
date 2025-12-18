@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои Чек-листы</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="auth-container">
+        <div class="container auth-form" id="login-view">
+            <h1>Вход в систему</h1>
+            <form id="login-form">
+                <input type="email" id="login-email" placeholder="Email" required>
+                <input type="password" id="login-password" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+            <p class="auth-switch">Нет аккаунта? <a href="#" id="show-register">Зарегистрироваться</a></p>
+        </div>
+
+        <div class="container auth-form" id="register-view" style="display: none;">
+            <h1>Регистрация</h1>
+            <form id="register-form">
+                <input type="text" id="register-name" placeholder="Ваше имя" required>
+                <input type="email" id="register-email" placeholder="Email" required>
+                <input type="password" id="register-password" placeholder="Пароль" required>
+                <button type="submit">Создать аккаунт</button>
+            </form>
+            <p class="auth-switch">Уже есть аккаунт? <a href="#" id="show-login">Войти</a></p>
+        </div>
+    </div>
+
+    <div id="app-container" style="display: none;">
+         <div class="container">
+            <header class="app-header">
+                <div id="user-info"></div>
+                <h1>Мои чек-листы</h1>
+                <button id="logout-btn">Выйти</button>
+            </header>
+
+            <main id="app">
+                <div class="loader">Загрузка...</div>
+            </main>
+
+            <section class="add-checklist-section">
+                <h2>Добавить новый чек-лист</h2>
+                <form id="add-checklist-form">
+                    <input type="text" id="new-checklist-title" placeholder="Введите название..." required>
+                    <button type="submit">Добавить</button>
+                </form>
+            </section>
+            
+            <footer>
+                <p>Курсовая работа, 2025</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
